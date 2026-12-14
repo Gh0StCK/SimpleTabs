@@ -1,6 +1,6 @@
 # Simple Tabs
 
-<p><a href="https://github.com/sponsors/Gh0StCK"><kbd>♥ Sponsor on GitHub</kbd></a></p>
+<p><a href="https://github.com/sponsors/Gh0StCK"><strong>♥ Sponsor on GitHub</strong></a></p>
 
 > ⚠️ **Important note**: This is an unofficial update of the Simple Tabs addon to support current Blender versions. This version is not associated with the original developers and is maintained by the community.
 
