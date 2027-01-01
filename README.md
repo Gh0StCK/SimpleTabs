@@ -30,13 +30,6 @@ Fix: Proper tab update on .blend savefile load
 
 - Blender 5.0 or higher
 
-## Installation
-
-1. Download the latest version of the addon
-2. In Blender open Preferences -> Add-ons
-3. Click "Install" and select the downloaded file
-4. Enable the addon in the list (check the box)
-
 ## Usage
 
 After installation, a new SIMPLE TABS button will appear in the 3D View. Click on it to:
@@ -67,9 +60,10 @@ Original authors:
 - MasterXeon1001
 
 Update for current Blender version:
-- gh0stck 
+- gh0stck
 
+## Installation from source (3.1.1)
 
+Use Blender 5.0.0 or newer for the extension package. From the repository root, build the ZIP with `blender --command extension build`. The archive must contain `blender_manifest.toml` and `__init__.py` at its root. Choose **Install from Disk** in Blender's preferences. Disable the legacy copy before enabling the extension.
 
-
-
+Check the version inside the package before installing. [Release archives](https://github.com/Gh0StCK/SimpleTabs/releases) may contain an earlier version than this branch.

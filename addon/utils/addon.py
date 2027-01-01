@@ -2,7 +2,7 @@ import bpy
 
 
 def module() -> str:
-    return __name__.partition('.')[0]
+    return __package__.rsplit('.', 2)[0]
 
 
 def prefs() -> bpy.types.AddonPreferences:

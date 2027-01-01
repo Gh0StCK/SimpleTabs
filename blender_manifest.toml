@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "simple_tabs"
+version = "3.1.1"
+name = "Simple Tabs"
+tagline = "Organize and rename sidebar tabs in the 3D Viewport"
+maintainer = "Gh0StCK"
+type = "add-on"
+website = "https://github.com/Gh0StCK/SimpleTabs"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Import and export sidebar settings"
+
+[build]
+paths_exclude_pattern = ["/.git/", "/.github/", "/.gitignore", "__pycache__/", "*.pyc", "/*.zip"]
